@@ -10,7 +10,7 @@ In the diagrams below, the blue boxes are nouns and the red ovals are verbs – 
 * **Subjects** are entities—people or things—under consideration.
 * **Identifiers** are labels which refer to entities. They are used to keep track of what we know about those entities.
 * **Attributes** are what we know about people and things. They describe the state, appearance, or other qualities of an entity.
-* # **Correlate** means to associate attributes with particular entities, to associate what we know about someone with either an identifier in the system or a subject in question.
+* **Correlate** means to associate attributes with particular entities, to associate what we know about someone with either an identifier in the system or a subject in question.
 
 
 
@@ -138,7 +138,7 @@ When a Verifier asks for data from a Holder, the Holder typically bundles a set 
 https://w3c.github.io/vc-data-model/
 
 # Universal Resolver
-The Universal Resolver is directly related to the work that has been done by the Rebooting-the-Web-of-Trust and Internet Identity Workshop communities around a Decentralized Public Key Infrastructure (DPKI) and Decentralized Identifiers (DIDs), which support different “methods” for registering identifiers on decentralized systems such as the Bitcoin blockchain, Sovrin, Ethereum, IPFS, and others. Note that the DID spec is currently undergoing a “hardening” phase, and that the work presented here is an early developers’ implementation meant to encourage the participation of the community and to accelerate the joint development of key decentralized identity primitives.
+The Universal Resolver is directly related to the work that has been done by the Rebooting-the-Web-of-Trust and Internet Identity Workshop communities around a Decentralized Public Key Infrastructure (DPKI) and Decentralized Identifiers (DIDs), which support different “methods” for registering identifiers on decentralized systems such as the Bitcoin blockchain, Sovrin, Ethereum, IPFS, and others. **Note that the DID spec is currently undergoing a “hardening” phase, and that the work presented here is an early developers’ implementation meant to encourage the participation of the community and to accelerate the joint development of key decentralized identity primitives.**
 
 This tool fulfills a similar purpose as Bind does in the DNS system: resolution of identifiers. However, instead of working with domain names, we work with self-sovereign identifiers that can be created and registered directly by the entities they refer to.
 
@@ -151,5 +151,5 @@ Resolver uses driver to query> Service for DID document (endpoints)
 Resolver uses DID specified endpoints to point App to required content on IPFS etc
 
 
-The big fat DID specification:
+# The big fat DID specification:
 https://w3c-ccg.github.io/did-spec/
