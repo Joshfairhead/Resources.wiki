@@ -56,7 +56,7 @@ DID JSON components:
 3. **A set of service endpoints** that describe where and how to interact with the identified entity.
 4. **A set of authorized capabilities** for the identified entity -- or other delegated entities -- to make changes to the DID document.
 5. **Timestamps for auditing.**
-6. **A optional JSON-LD signature **if needed for verifying the integrity of the document.
+6. **A optional JSON-LD signature** if needed for verifying the integrity of the document.
 
 **DID Methods**
 A specific goal of DID architecture is to enable DIDs and DID documents to be adapted to any modern blockchain, distributed ledger, or other decentralized network capable of resolving a unique key into a unique value. It does not matter whether the blockchain is public, private, permissionless, or permission. What does matter is how a DID and DID document are created, resolved, and managed on a specific blockchain.
