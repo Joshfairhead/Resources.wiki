@@ -7,6 +7,7 @@ _Identity is how we keep track of people and things and, in turn, how they keep 
 Digital identities are simply **tools** which help organizations and individuals manage real-world identity. In the simplest terms, digital identities help keep track of people digitally. An identity system is a collection of tools and techniques used to keep track of people and things. We treat people differently based on their identity: treating our friends and family differently from strangers and known threats
 
 In the diagrams below, the blue boxes are nouns and the red ovals are verbs – the building blocks for describing identity systems. We start with the simplest identity system, using three nouns and a verb:
+![](https://github.com/Joshfairhead/Resources/blob/master/Identity%20Images/Sub_Att_ID.png?raw=true)
 * **Subjects** are entities—people or things—under consideration.
 * **Identifiers** are labels which refer to entities. They are used to keep track of what we know about those entities.
 * **Attributes** are what we know about people and things. They describe the state, appearance, or other qualities of an entity.
@@ -103,6 +104,7 @@ Challenge/response authentication protocol that will work with any DID that supp
 **DID and verifiable claims**
 DIDs are a base layer of decentralised identity infrastructure. The next layer higher where most value is unlocked is **Verifiable Claims**. [Please check primer](https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-fall2017/blob/master/topics-and-advance-readings/verifiable-claims-primer.md). 
 
+![](https://github.com/Joshfairhead/Resources/blob/master/Identity%20Images/Verifiable_claims.png?raw=true)
 
 
 # VC Primer:
@@ -124,15 +126,19 @@ The Verifiable Claims ecosystem is composed of four primary roles:
 * The **Verifier** requests a **profile** of the **Subject**. **A profile** contains a specific set of credentials. The **verifier** verifies that the credentials provided in the profile are fit-for-purpose.
 * The **Identifier Registry** is a mechanism that is used to issue identifiers for **Subjects**.
 A visual depiction of the ecosystem above is shown below:
-
+![](https://github.com/Joshfairhead/Resources/blob/master/Identity%20Images/Verifiable_claims_primer.png?raw=true)
 
 The ecosystem roles exchange data that enables the realization of the previously mentioned use cases. The data that is exchanged differs based on the roles participating, but is fundamentally composed of Claims, Credentials, and Profiles.
 
 A claim is statement about a subject, expressed as a subject-property-value relationship:
+![](https://github.com/Joshfairhead/Resources/blob/master/Identity%20Images/claimisastatement.png?raw=true)
  
 When an Issuer sends data to a Holder, it bundles a set of claims into a data structure called a credential and digitally signs the data structure:
+![](https://github.com/Joshfairhead/Resources/blob/master/Identity%20Images/Verifiablecredential.png?raw=true)
+
 
 When a Verifier asks for data from a Holder, the Holder typically bundles a set of credentials into a data structure called a profile and digitally signs the data structure:
+![](https://github.com/Joshfairhead/Resources/blob/master/Identity%20Images/verifiableprofile.png?raw=true)
 
 
 # VC Full Standards
