@@ -4,8 +4,8 @@
 * Curation - Registries
 * Prediction
 * Consensus
-* Governance - DAO Upgrades
-* Arbitration - Third party dispute resolution
+* Governance / Upgrades
+* * Arbitration - Third party dispute resolution
 * Interoperability
 * * Standards
 * * Data structures (Token formats)
