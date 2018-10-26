@@ -54,7 +54,7 @@ To note:
 * Apply to nature and give the forest and rivers rights!
 
 Nature 1.0:
-* Trees
+* Trees ([not actually so "dumb"!](https://www.youtube.com/watch?v=yWOqeyPIVRo))
     * Need nutrients 
     * Need rain 
     * Recreate themselves
