@@ -6,6 +6,9 @@
 * Consensus
 * Governance / Upgrades
 * * Arbitration - Third party dispute resolution
+* * Futuracy
+* * Liquid Democracy
+* * Quadratic voting
 * Interoperability
 * * Standards
 * * Data structures (Token formats)
