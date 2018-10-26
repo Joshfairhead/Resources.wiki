@@ -14,4 +14,9 @@
 * * Compounds
 * * * Sets
 * * * Hierarchys
-* Micro-economic: Securities, stablecoins, equity, bonds, derivatives
+* Micro-economic 
+* * Securities 
+* * Stablecoins 
+* * Equity 
+* * Bonds 
+* * Derivatives
