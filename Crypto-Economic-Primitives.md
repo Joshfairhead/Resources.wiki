@@ -9,9 +9,9 @@
 * Interoperability
 * * Standards
 * * Data structures (Token formats)
-** Inter-network networks (Polkadot, Cosmos)
-** Wrappers 
-** Compounds
-*** Sets
-*** Hierarchys
+* * Inter-network networks (Polkadot, Cosmos)
+* * Wrappers 
+* * Compounds
+* * * Sets
+* * * Hierarchys
 * Micro-economic: Securities, stablecoins, equity, bonds, derivatives
