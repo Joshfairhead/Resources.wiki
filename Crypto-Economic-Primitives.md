@@ -16,10 +16,10 @@
 * * Wrappers 
 * * Compounds
 * * * Sets
-* * * Hierarchys
+* * * Hierarchies
 * Micro-economic 
 * * Securities 
-* * Stablecoins 
+* * Stable coins 
 * * Equity 
 * * Bonds 
 * * Derivatives
