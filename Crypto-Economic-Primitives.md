@@ -1,4 +1,4 @@
-* Identity
+* [Identity](https://github.com/Joshfairhead/Resources/wiki/Identity-Primers)
 * Reputation
 * Proofs
 * Curation - Registries
