@@ -83,4 +83,21 @@ Open questions and notes:
 * Open motors and Robotic are focused on ride sharing cars.
 * The presentation from Interlinked.ai is integrated into these notes also
 ---------------------------
+Frames:
+Token perspective
+• Store of value
+• Security, asset, currency
+
+Active Token /Access rights
+• Usage token
+• Work token
+• Reputation token
+
+Fungibility perspective
+• Only quantity - can be merged/divided
+• Non Fungible Token; can be distinguished as unique (ownership of object)
+
+Legal perspective
+• Is it money? Is it a security? Does it pass the howe test? Did people invest? etc.
+---------------------------
 Further thoughts on the above or the inevitable "redesigning nature"?
