@@ -96,11 +96,24 @@ Active Token /Access rights
 
 Fungibility perspective
 * Only quantity - can be merged/divided
-* Non Fungible Token; can be distinguished as unique (ownership of object)
+* Non Fungible Token; can be distinguished from other tokens - collectables, claims, credentials.
 
 Legal perspective
 * Is it money? Is it a security? Does it pass the howe test? Did people invest? etc.
 
+Known projects:
+* Solar coin
+* Electric chain
+* Sun exchange
+* Energi mine
+* Plastic bank
+* Earth dollar
+* Bit Seeds
+* Eco Coiin
+* Earth Token
+* Recycle to coin
+
 ---------------------------
 
 Further thoughts on the above or the inevitable "redesigning nature"?
+We lack modelling and forecasting tools!
