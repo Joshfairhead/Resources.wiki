@@ -1,4 +1,4 @@
-These are notes from "Nature 2.0" which I find highly interesting as a thought experiment. How do we design it so an automated planet acts in symbiosis with itself? 
+Some notes from "Nature 2.0" - interesting as a thought experiment. How do we design it so an automated planet acts in symbiosis with itself?? 
 
 Notes:
 ---------------------------
