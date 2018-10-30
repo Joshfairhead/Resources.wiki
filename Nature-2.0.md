@@ -85,19 +85,21 @@ Open questions and notes:
 ---------------------------
 Frames:
 Token perspective
-• Store of value
-• Security, asset, currency
+* Store of value
+* Security, asset, currency
 
 Active Token /Access rights
-• Usage token
-• Work token
-• Reputation token
+* Usage token
+* Work token
+* Reputation token
 
 Fungibility perspective
-• Only quantity - can be merged/divided
-• Non Fungible Token; can be distinguished as unique (ownership of object)
+* Only quantity - can be merged/divided
+* Non Fungible Token; can be distinguished as unique (ownership of object)
 
 Legal perspective
-• Is it money? Is it a security? Does it pass the howe test? Did people invest? etc.
+* Is it money? Is it a security? Does it pass the howe test? Did people invest? etc.
+
 ---------------------------
+
 Further thoughts on the above or the inevitable "redesigning nature"?
