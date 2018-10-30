@@ -83,7 +83,8 @@ Open questions and notes:
 * Open motors and Robotic are focused on ride sharing cars.
 * The presentation from Interlinked.ai is integrated into these notes also
 ---------------------------
-Frames:
+**Frames:**
+
 Token perspective
 * Store of value
 * Security, asset, currency
