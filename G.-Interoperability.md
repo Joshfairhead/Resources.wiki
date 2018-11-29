@@ -1,0 +1,1 @@
+Atomic Swap comparison chart: https://swapready.net/
