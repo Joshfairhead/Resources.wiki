@@ -11,4 +11,5 @@ Tooling:
 * [Loomio](https://www.loomio.org/)
 
 Incentives:
+* [Grants](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
 * [Air Drops](https://airdropalert.com/)
