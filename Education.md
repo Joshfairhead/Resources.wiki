@@ -6,3 +6,4 @@ Education should ideally be an iterative process of [holistic learning](https://
 * Further topics: https://ncase.me
 * A variety of essays: https://www.stilldrinking.org/essays.php
 * Polymath project: https://thepolymathproject.com/about/
+* Truth about computing: https://xkcd.com/2030/
