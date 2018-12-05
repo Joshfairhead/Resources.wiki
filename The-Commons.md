@@ -1,15 +1,37 @@
-Education:
+## Education:
 * [Commons Transition](https://primer.commonstransition.org)
 * [Collaborative working patters](https://patterns.sociocracy30.org/) 
 * [Bitcoin Whitepaper Annotated](https://genius.com/Satoshi-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system-annotated)
 * [Graph structures - advanced](https://www.avivz.net/publications.html)
 * [Crypto Stack](https://beta.kauri.io/article/9a7d8927c9484f879d761981d70a42df/v1/tools-for-dapp-development)
 
-Tooling:
+## Tooling:
 * [One Click Orgs](http://www.oneclickorgs.com/)
 * [Cobudget](https://cobudget.co/)
 * [Loomio](https://www.loomio.org/)
 
-Funds:
-* [Grants](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
-* [Air Drops](https://airdropalert.com/)
+## Funds:
+
+### Web3 Grants programs
+[Ethereum Foundation](https://blog.ethereum.org/2018/05/02/announcing-may-2018-cohort-ef-grants/): Funding Public infrastructure and community goods.
+[Ethereum Community Fund](https://ecf.network/): Funding projects that helps grow the Ethereum Ecosystem.
+[EthPrize](http://ethprize.io/) Funding ecosystem needs
+[Aragon Nest](https://wiki.aragon.one/nest/): Funding projects and tools that support the Ethereum Ecosystem.
+[Gnosis Ecosystem Fund](https://github.com/gnosis/Gnosis-Ecosystem-Fund): Funding projects that helps grow the Ethereum Ecosystem.
+[Maker Fund](https://stable.fund/): Funding projects that use the MakerDAO Dai stablecoin.
+[Zcash Foundation](https://github.com/ZcashFoundation): Funding privacy blockchain projects and initiatives.
+[Stellar Grants Program](https://www.stellar.org/lumens/stellar-partnership-grant-program/): Funding stellar projects
+[BlockStack Grants](https://blockstack.org/funding/): Funding the creation and development of blockstack applications
+[EOS VC](https://vc.eos.io/): Funding the development of EOS applications
+[Request Fund](https://blog.request.network/request-network-project-update-january-19th-2018-announcing-a-30-million-request-fund-6a6f87d27d43): Funding Request Network financial applications
+[Social Alpha Foundation](https://www.socialalphafoundation.org/): Funding social good and education focused projects.
+[List of other web 2.0 open source software grant programs]
+
+### Web3 Incubation Projects
+* [Consensys Tachyon]((https://tachyoncv.vc/)
+* [Status Incubate](https://incubate.status.im/)
+* [Social Coding](https://giveth.io/social coding)
+* [DAOIncubator](https://www.dao.sarl/)
+
+
+[Air Drops](https://airdropalert.com/)
