@@ -14,6 +14,7 @@
 
 ### Web3 Grants programs
 * [Ethereum Foundation](https://blog.ethereum.org/2018/05/02/announcing-may-2018-cohort-ef-grants/): Funding Public infrastructure and community goods.
+* [Web3 Foundation/Parity](collab.web3.foundation)
 * [Ethereum Community Fund](https://ecf.network/): Funding projects that helps grow the Ethereum Ecosystem.
 * [EthPrize](http://ethprize.io/) Funding ecosystem needs
 * [Aragon Nest](https://wiki.aragon.one/nest/): Funding projects and tools that support the Ethereum Ecosystem.
@@ -25,7 +26,8 @@
 * [EOS VC](https://vc.eos.io/): Funding the development of EOS applications
 * [Request Fund](https://blog.request.network/request-network-project-update-january-19th-2018-announcing-a-30-million-request-fund-6a6f87d27d43): Funding Request Network financial applications
 * [Social Alpha Foundation](https://www.socialalphafoundation.org/): Funding social good and education focused projects.
-* [List of other web 2.0 open source software grant programs]
+* [List of other web 2.0 open source software grant programs](https://guide.opentech.fund/appendix-iv-alternative-sources-of-support)
+* [ETHProducts collaborative list](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
 
 ### Web3 Incubation Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
