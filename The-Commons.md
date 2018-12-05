@@ -30,8 +30,7 @@
 ### Web3 Incubation Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
 * [Status Incubate](https://incubate.status.im/)
-* [Social Coding](https://giveth.io/social coding)
+* [Giveth Social Coding](https://giveth.io/)
 * [DAOIncubator](https://www.dao.sarl/)
 
 
-[Air Drops](https://airdropalert.com/)
