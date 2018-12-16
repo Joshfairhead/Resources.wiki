@@ -38,4 +38,10 @@
 * [Giveth Social Coding](https://giveth.io/)
 * [DAOIncubator](https://www.dao.sarl/)
 
+### DAO's
+* https://opencollective.com
+* https://comradecoop.com/
+* https://www.openideo.com/
+* https://quirky.com/
+
 
