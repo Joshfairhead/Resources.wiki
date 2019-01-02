@@ -1,4 +1,4 @@
-Atomic Swap comparison chart: https://swapready.net/
+[Atomic Swap Comparison Chart](https://swapready.net/)
 
 ![Types of interoperability](https://github.com/Joshfairhead/Resources/blob/master/Interoperability/Interoperability_types.jpeg)
 
