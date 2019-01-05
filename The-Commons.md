@@ -31,6 +31,7 @@
 * [Mission Billion](http://id4d.worldbank.org/missionbillion): MIT Challenge winning $100,000 funding for Digital ID
 * [List of other web 2.0 open source software grant programs](https://guide.opentech.fund/appendix-iv-alternative-sources-of-support)
 * [Handshake - supporting OSS with a $10.2m faucet](https://www.handshake.org/)
+* [Gitcoin Grants] (https://gitcoin.co/grants/)
 * [ETHProducts collaborative list](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
 
 ### Web3 Incubation Projects:
