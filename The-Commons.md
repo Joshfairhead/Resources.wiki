@@ -46,4 +46,9 @@
 * https://www.openideo.com/
 * https://quirky.com/
 
+### Charity
+* https://giveth.io
+* https://www.aidcoin.co
+* https://alice.si/
+
 
