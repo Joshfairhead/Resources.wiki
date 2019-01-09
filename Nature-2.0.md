@@ -1,4 +1,5 @@
 Some notes from "Nature 2.0" by Trent McConaghy @Web3 Summit Berlin 2018
+
 Notes:
 ---------------------------
 With the growth in AI we are seeing a movement towards smart vehicles. Its unlikely to be just smart Ubers; AI will also likely displace 13m truck drivers. Retail it will displace 4.6m jobs. It will also displace creative jobs and AI researchers too - lets start there. 
