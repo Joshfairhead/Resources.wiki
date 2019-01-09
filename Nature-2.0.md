@@ -1,5 +1,4 @@
-Some notes from "Nature 2.0" - interesting as a thought experiment. How do we design it so an automated planet acts in symbiosis with itself?? 
-
+Some notes from "Nature 2.0" by Trent McConaghy @Web3 Summit Berlin 2018
 Notes:
 ---------------------------
 With the growth in AI we are seeing a movement towards smart vehicles. Its unlikely to be just smart Ubers; AI will also likely displace 13m truck drivers. Retail it will displace 4.6m jobs. It will also displace creative jobs and AI researchers too - lets start there. 
@@ -117,3 +116,6 @@ Known projects:
 
 Further thoughts on the above or the inevitable "redesigning nature"?
 We lack modelling and forecasting tools!
+---------------------------
+
+[Nature 2.0 Website](https://nature2.ooo/)
