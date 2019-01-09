@@ -33,6 +33,7 @@
 * [Handshake - supporting OSS with a $10.2m faucet](https://www.handshake.org/)
 * [Gitcoin Grants] (https://gitcoin.co/grants/)
 * [ETHProducts collaborative list](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
+* [Resources for decentralised organising](https://hackmd.io/s/Skh_dXNbE)
 
 ### Web3 Incubation Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
