@@ -121,3 +121,4 @@ We lack modelling and forecasting tools!
 ---------------------------
 
 [Nature 2.0 Website](https://nature2.ooo/)
+[JP Doomernik Lecture](https://www.youtube.com/watch?v=fWBuvwlWc6E)
