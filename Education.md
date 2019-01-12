@@ -1,4 +1,4 @@
-Education should ideally be an iterative process of [holistic learning](https://www.youtube.com/watch?v=wS7CZIJVxFY). This is where the word university came from at least. What you study is up to you, but below is a list of resources I like. 
+Education should ideally be an iterative process of [holistic learning](https://www.youtube.com/watch?v=wS7CZIJVxFY). This is where the word university came from at least. What you study is up to you, but below are resources that may be useful. 
 
 * On universal truth: https://www.closertotruth.com/
 * Whats changing: https://primer.commonstransition.org
