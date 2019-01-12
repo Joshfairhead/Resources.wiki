@@ -8,3 +8,4 @@ Education should ideally be an iterative process of [holistic learning](https://
 * Polymath project: https://thepolymathproject.com/about/
 * Truth about computing: https://xkcd.com/2030/
 * Financial education: https://www.mruniversity.com/ 
+* Concise, specialised Ethereum Knowlege: https://docs.ethhub.io/ 
