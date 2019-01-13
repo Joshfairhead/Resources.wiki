@@ -5,6 +5,7 @@
 * [Graph structures - advanced](https://www.avivz.net/publications.html)
 * [Crypto Stack](https://beta.kauri.io/article/9a7d8927c9484f879d761981d70a42df/v1/tools-for-dapp-development)
 * [Participatory Orgs Project](https://github.com/ParticipatoryOrgs)
+* [Resources for decentralised organising](https://hackmd.io/s/Skh_dXNbE)
 
 ## Old World Web2 Tooling:
 * [One Click Orgs](http://www.oneclickorgs.com/)
@@ -33,7 +34,7 @@
 * [Handshake - supporting OSS with a $10.2m faucet](https://www.handshake.org/)
 * [Gitcoin Grants] (https://gitcoin.co/grants/)
 * [ETHProducts collaborative list](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
-* [Resources for decentralised organising](https://hackmd.io/s/Skh_dXNbE)
+
 
 ### Web3 Incubation Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
