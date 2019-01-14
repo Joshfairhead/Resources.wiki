@@ -32,7 +32,9 @@
 * [Mission Billion](http://id4d.worldbank.org/missionbillion): MIT Challenge winning $100,000 funding for Digital ID
 * [List of other web 2.0 open source software grant programs](https://guide.opentech.fund/appendix-iv-alternative-sources-of-support)
 * [Handshake - supporting OSS with a $10.2m faucet](https://www.handshake.org/)
-* [Gitcoin Grants] (https://gitcoin.co/grants/)
+* [Gitcoin Grants](https://gitcoin.co/grants/)
+* [Pineapple Fund](https://pineapplefund.org/)
+* [Enterprize Ethereum Alliance](https://entethalliance.org/)
 * [ETHProducts collaborative list](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
 
 
