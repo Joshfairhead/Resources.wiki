@@ -6,6 +6,7 @@
 * [Crypto Stack](https://beta.kauri.io/article/9a7d8927c9484f879d761981d70a42df/v1/tools-for-dapp-development)
 * [Participatory Orgs Project](https://github.com/ParticipatoryOrgs)
 * [Resources for decentralised organising](https://hackmd.io/s/Skh_dXNbE)
+* [Digital Library Of The Commons Repository](http://dlc.dlib.indiana.edu/dlc/)
 
 ## Old World Web2 Tooling:
 * [One Click Orgs](http://www.oneclickorgs.com/)
@@ -45,6 +46,11 @@
 * [DAOIncubator](https://www.dao.sarl/)
 * [0x Accelerator](https://0x.smapply.io/)
 * [Panvala](https://medium.com/@Panvala/panvala-token-grant-applications-from-gnosis-status-and-level-k-be63ae503ca9)
+
+### Institutional funding
+* [Andrew Mellon Foundation](http://www.mellon.org/)
+* [International Association for the Study of the Commons (IASC)](http://www.iasc-commons.org/)
+* [Office of the Vice Provost for Research (OVPR)](http://ovpr.indiana.edu/)
 
 ### DAO's
 * https://opencollective.com
