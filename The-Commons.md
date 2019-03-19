@@ -1,4 +1,5 @@
 ## Education:
+* [P2P wiki - Education](https://wiki.p2pfoundation.net/Category:Education?utm_source=user_mailer&utm_medium=email&utm_campaign=catch_up)
 * [Commons Transition](https://primer.commonstransition.org)
 * [Collaborative working patters](https://patterns.sociocracy30.org/) 
 * [Bitcoin Whitepaper Annotated](https://genius.com/Satoshi-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system-annotated)
@@ -63,4 +64,7 @@
 * https://www.aidcoin.co
 * https://alice.si/
 
+### Value networks
+* http://commonsstrategies.org
+* http://www.sensorica.co
 
