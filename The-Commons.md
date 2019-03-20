@@ -38,6 +38,7 @@
 * [Pineapple Fund](https://pineapplefund.org/)
 * [Enterprize Ethereum Alliance](https://entethalliance.org/)
 * [ETHProducts collaborative list](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
+* [Tusk Philanthropies](https://tuskphilanthropies.com/) - Voting and feeding the hungry
 
 
 ### Web3 Incubation Projects:
