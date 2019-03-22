@@ -39,7 +39,6 @@
 * [Pineapple Fund](https://pineapplefund.org/)
 * [Enterprize Ethereum Alliance](https://entethalliance.org/)
 * [ETHProducts collaborative list](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
-* [Tusk Philanthropies](https://tuskphilanthropies.com/) - Voting and feeding the hungry
 
 
 ### Web3 Incubation Projects:
@@ -50,10 +49,13 @@
 * [0x Accelerator](https://0x.smapply.io/)
 * [Panvala](https://medium.com/@Panvala/panvala-token-grant-applications-from-gnosis-status-and-level-k-be63ae503ca9)
 
+
 ### Institutional funding
 * [Andrew Mellon Foundation](http://www.mellon.org/)
 * [International Association for the Study of the Commons (IASC)](http://www.iasc-commons.org/)
 * [Office of the Vice Provost for Research (OVPR)](http://ovpr.indiana.edu/)
+* [Tusk Philanthropies](https://tuskphilanthropies.com/) - Voting and feeding the hungry
+* [Xprize](https://www.xprize.org/)
 
 ### DAO's
 * https://opencollective.com
