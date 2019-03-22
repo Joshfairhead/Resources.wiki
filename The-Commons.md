@@ -32,7 +32,6 @@
 * [Request Fund](https://blog.request.network/request-network-project-update-january-19th-2018-announcing-a-30-million-request-fund-6a6f87d27d43): Funding Request Network financial applications
 * [Social Alpha Foundation](https://www.socialalphafoundation.org/): Funding social good and education focused projects.
 * [Gnosis Fund](https://blog.gnosis.pm/unveiling-the-gnosis-ecosystem-fund-7353926bfb65)
-* [Mission Billion](http://id4d.worldbank.org/missionbillion): MIT Challenge winning $100,000 funding for Digital ID
 * [List of other web 2.0 open source software grant programs](https://guide.opentech.fund/appendix-iv-alternative-sources-of-support)
 * [Handshake - supporting OSS with a $10.2m faucet](https://www.handshake.org/)
 * [Gitcoin Grants](https://gitcoin.co/grants/)
@@ -56,6 +55,7 @@
 * [Office of the Vice Provost for Research (OVPR)](http://ovpr.indiana.edu/)
 * [Tusk Philanthropies](https://tuskphilanthropies.com/) - Voting and feeding the hungry
 * [Xprize](https://www.xprize.org/)
+* [Mission Billion](http://id4d.worldbank.org/missionbillion): MIT Challenge winning $100,000 funding for Digital ID
 
 ### DAO's
 * https://opencollective.com
