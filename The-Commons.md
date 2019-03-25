@@ -64,11 +64,15 @@
 * https://quirky.com/
 
 ### Charity
-* https://giveth.io
 * https://www.aidcoin.co
 * https://alice.si/
 
-### Value networks
+### Value networks & Makers
+* https://giveth.io
 * http://commonsstrategies.org
 * http://www.sensorica.co
+* https://www.cre8.xyz/about
+
+
+
 
