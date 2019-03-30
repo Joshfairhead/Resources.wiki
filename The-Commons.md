@@ -56,6 +56,7 @@
 * [Tusk Philanthropies](https://tuskphilanthropies.com/) - Voting and feeding the hungry
 * [Xprize](https://www.xprize.org/)
 * [Mission Billion](http://id4d.worldbank.org/missionbillion): MIT Challenge winning $100,000 funding for Digital ID
+* [Biomimicary Institute](https://innovation.biomimicry.org/launchpad/)
 
 ### DAO's
 * https://opencollective.com
