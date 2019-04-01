@@ -46,8 +46,8 @@
 * [Giveth Social Coding](https://giveth.io/)
 * [DAOIncubator](https://www.dao.sarl/)
 * [0x Accelerator](https://0x.smapply.io/)
-* [Panvala](https://medium.com/@Panvala/panvala-token-grant-applications-from-gnosis-status-and-level-k-be63ae503ca9)
-* * List of Panvala hopefuls: 
+* [Panvala](https://medium.com/@Panvala/panvala-token-grant-applications-from-gnosis-status-and-level-k-be63ae503ca9). Projects to Shill:
+* * Giveth
 * * BrightID 
 
 
