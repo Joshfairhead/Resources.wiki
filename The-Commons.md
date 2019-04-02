@@ -69,6 +69,7 @@
 ### Charity
 * https://www.aidcoin.co
 * https://alice.si/
+* [Save the Oceans)(https://heritage.aero/)
 
 ### Value networks & Makers
 * https://giveth.io
