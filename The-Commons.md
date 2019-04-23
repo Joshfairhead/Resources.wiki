@@ -78,6 +78,7 @@
 * http://www.sensorica.co
 * https://www.cre8.xyz/about
 * http://cogov.startbutton.com
+* http://reports.uk.coop/economy2018/
 
 ### Ethical banking
 * https://www.triodos.co.uk/
