@@ -43,6 +43,7 @@
 
 ### Web3 Incubation Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
+* [Ontology dapps/games](https://medium.com/ontologynetwork/ontology-dapp-incentive-models-descriptions-and-how-to-apply-e982e54c991)
 * [Status Incubate](https://incubate.status.im/)
 * [Giveth Social Coding](https://giveth.io/)
 * [DAOIncubator](https://www.dao.sarl/)
