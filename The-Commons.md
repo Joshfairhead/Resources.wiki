@@ -9,6 +9,7 @@
 * [Resources for decentralised organising](https://hackmd.io/s/Skh_dXNbE)
 * [Digital Library Of The Commons Repository](http://dlc.dlib.indiana.edu/dlc/)
 * [Open Value Networks](https://docs.google.com/document/d/1iwQz5SSw2Bsi_T41018E3TkPD-guRCAhAeP9xMdS2fI/pub)
+* [Opencraft Handbook](https://handbook.opencraft.com/en/latest/organization/)
 
 ## Old World Web2 Tooling:
 * [One Click Orgs](http://www.oneclickorgs.com/)
