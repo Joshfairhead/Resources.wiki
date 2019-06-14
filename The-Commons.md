@@ -40,7 +40,7 @@
 * [Enterprize Ethereum Alliance](https://entethalliance.org/)
 * [ETHProducts collaborative list](https://hackmd.io/z5zFMTjiRJqs-4Wm43bJtQ)
 * [Ledger; human centric software](https://ledgerproject.eu/) & [Link](https://ledger-open-call.fundingbox.com/)
-
+* [Bamboo Capital Partners](http://www.bamboocp.com/news/blended-finance-technology-impact-fund/attachment/250319-bamboo-bloc-fund/) Blended finance impact fund
 
 ### Web3 Incubation Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
