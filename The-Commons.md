@@ -64,6 +64,7 @@
 * [Mission Billion](http://id4d.worldbank.org/missionbillion): MIT Challenge winning $100,000 funding for Digital ID
 * [Biomimicary Institute](https://innovation.biomimicry.org/launchpad/)
 * [EU Blockchain for social good - $1m](https://ec.europa.eu/research/eic/index.cfm?pg=prizes_blockchains)
+* [Chivas Venture](https://www.chivas.com/en-EN/the-venture) equity free social impact fund
 
 ### DAO's
 * https://opencollective.com
