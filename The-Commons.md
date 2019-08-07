@@ -42,6 +42,7 @@
 * [Ledger; human centric software](https://ledgerproject.eu/) & [Link](https://ledger-open-call.fundingbox.com/)
 * [Bamboo Capital Partners](http://www.bamboocp.com/news/blended-finance-technology-impact-fund/attachment/250319-bamboo-bloc-fund/) Blended finance impact fund
 * [Funding Box](https://fundingbox.com) various opportunities inc impact investment
+* [Samsung Next](https://samsungnexteurope.typeform.com/to/DtpcWw)
 
 ### Web3 Incubation Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
