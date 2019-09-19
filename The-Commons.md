@@ -46,7 +46,7 @@
 * [UNICEF Innovation fund](https://www.unicef.org/serbia/en/unicef-innovation-fund-call-frontier-technologies)
 * [Grants for the Web](https://forum.grantfortheweb.org/)
 
-### Web3 Incubation Projects:
+### Web3 Incubation/Acceleration Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
 * [Ontology dapps/games](https://medium.com/ontologynetwork/ontology-dapp-incentive-models-descriptions-and-how-to-apply-e982e54c991)
 * [Status Incubate](https://incubate.status.im/)
@@ -56,6 +56,7 @@
 * [Panvala](https://medium.com/@Panvala/panvala-token-grant-applications-from-gnosis-status-and-level-k-be63ae503ca9). Projects to Shill:
 * * Giveth
 * * BrightID 
+* [CV Labs](https://cvvc.com/index.php/cv-labs/our-project-one/programm?utm_source=redirect-incubation)
 
 
 ### Institutional funding
