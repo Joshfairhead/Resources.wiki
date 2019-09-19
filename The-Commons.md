@@ -43,7 +43,8 @@
 * [Bamboo Capital Partners](http://www.bamboocp.com/news/blended-finance-technology-impact-fund/attachment/250319-bamboo-bloc-fund/) Blended finance impact fund
 * [Funding Box](https://fundingbox.com) various opportunities inc impact investment
 * [Samsung Next stack zero](https://samsungnexteurope.typeform.com/to/DtpcWw)
-* [UNICEF Innovation fund](https://www.unicef.org/serbia/en/unicef-innovation-fund-call-frontier-technologies
+* [UNICEF Innovation fund](https://www.unicef.org/serbia/en/unicef-innovation-fund-call-frontier-technologies)
+* [Grants for the Web](https://forum.grantfortheweb.org/)
 
 ### Web3 Incubation Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
