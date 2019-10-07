@@ -45,6 +45,7 @@
 * [Samsung Next stack zero](https://samsungnexteurope.typeform.com/to/DtpcWw)
 * [UNICEF Innovation fund](https://www.unicef.org/serbia/en/unicef-innovation-fund-call-frontier-technologies)
 * [Grants for the Web](https://forum.grantfortheweb.org/)
+* [Next Gen Internet for EU commission](https://www.ngi.eu/about/) 
 
 ### Web3 Incubation/Acceleration Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
