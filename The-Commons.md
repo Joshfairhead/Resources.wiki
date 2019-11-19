@@ -47,6 +47,8 @@
 * [Grants for the Web](https://forum.grantfortheweb.org/)
 * [Next Gen Internet for EU commission](https://www.ngi.eu/about/) 
 * [Knight Foundation](https://knightfoundation.org/grants/) Like ledger grants
+* [Blockades](https://blockades.org/) Dan Hassan and other Inspiralers (he apparently made a lot of money from Bitcoin, and gives grants to aligned social initiates: reference Guy). 
+* [The Knight Foundation](https://knightfoundation.org/grants/) Grants for social action
 
 ### Web3 Incubation/Acceleration Projects:
 * [Consensys Tachyon](https://tachyoncv.vc/)
